@@ -616,7 +616,25 @@ Language toggle persists via `localStorage` through react-i18next's `languageDet
 2. Add Spanish equivalent to `es/translation.json`
 3. Use `t('section.key', 'Fallback text')` in your JSX
 
----
+### My Contribution 
+As a part of this project , I worked on :- 
+- User authentication systems
+- Login and signup functionality
+- Session handaling using JWT
+- Frontend UI imporvements
+- Testing and debugging
+- Dataabse connection and backend integration
+
+- ### Technologies Used
+- React.js
+- Tailwind.css
+- Node.js
+- Express.js
+- MYSQL
+- JWT Authentication
+
+
+
 
 ---
 
